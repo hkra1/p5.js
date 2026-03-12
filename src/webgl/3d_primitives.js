@@ -114,9 +114,8 @@ function primitives3D(p5, fn){
    * the new <a href="#/p5.Geometry">p5.Geometry</a> object. It will be called
    * once to create the new 3D shape.
    *
-   * See <a href="#/p5/beginGeometry">beginGeometry()</a> and
-   * <a href="#/p5/endGeometry">endGeometry()</a> for another way to build 3D
-   * shapes.
+   *  `buildGeometry()` is the recommended way to create complex static 3D shapes
+   *  in WebGL mode for better performance.
    *
    * Note: `buildGeometry()` can only be used in WebGL mode.
    *
